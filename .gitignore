@@ -1,8 +1,42 @@
+# Gradle / Android / NDK
 .gradle/
 .kotlin/
-.tools/
+.cxx/
+app/.cxx/
 build/
 app/build/
+local.properties
+captures/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.hprof
+*.jks
+*.keystore
+
+# IDE / Editores
+.idea/
+*.iml
+.vscode/
+*.swp
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Web (Astro / Node)
+website/node_modules/
+website/dist/
+website/.astro/
+website/.env*
+npm-debug.log*
+
+# Carpetas locales / herramientas del proyecto
+.tools/
 yin-control/
 third_party/
 research/
@@ -10,10 +44,4 @@ tmp/
 backups/
 AGENTS.md
 LICENSE
-local.properties
-*.jks
-*.keystore
 tools/Fetch-Codecs.ps1
-website/node_modules/
-website/dist/
-website/.astro/
